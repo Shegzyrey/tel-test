@@ -3,7 +3,7 @@ package com.example.catalog.controller;
 import java.time.Instant;
 import java.util.Map;
 
-import org.springframework.web.bind.ResponseEntity;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.bind.annotation.GetMapping;
 
