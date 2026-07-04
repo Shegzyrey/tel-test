@@ -1,4 +1,4 @@
-package com.example.catalog.controller;
+package com.example.oserv.controller;
 
 import java.time.Instant;
 import java.util.Map;
